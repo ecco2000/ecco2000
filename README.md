@@ -140,7 +140,7 @@ INITIAL JS  BUDGET ............... ≤ ~350KB gzipped (excl. 3D chunk, code-spli
 <div align="center">
 
 [![Email](https://img.shields.io/badge/EMAIL-samalidas2004%40gmail.com-8CFF6B?style=for-the-badge&labelColor=0A0A10)](mailto:samalidas2004@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-samalidas-6C4BA6?style=for-the-badge&labelColor=0A0A10)](https://linkedin.com/in/samalidas)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-samalidas-6C4BA6?style=for-the-badge&labelColor=0A0A10)](https://www.linkedin.com/in/samali-das-aa3005320/)
 [![GitHub](https://img.shields.io/badge/GITHUB-ecco2000-FF7A29?style=for-the-badge&labelColor=0A0A10)](https://github.com/ecco2000)
 
 </div>
